@@ -11,5 +11,6 @@ Manage ONOS: # password is karaf
 Comandos : 
 
 apps -a -s
-app activate org.onosproject.drivers.netconf 
+app activate org.onosproject.drivers.netconf
+ 
 curl -X POST -H "content-type:application/json" http://172.17.0.2:8181/onos/v1/network/configuration -d @/home/matias/Escritorio/NETCONF-SDN/prueba.json --user onos:rocks
