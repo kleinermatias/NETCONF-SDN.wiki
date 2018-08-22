@@ -1,12 +1,12 @@
 
 ### 1) Install yuma in the device.
 
-`$ sudo bash /compile_yuma123/utils_scripts/remote_install_yuma.sh`
+`$ cd ./compile_yuma123/utils_scripts && sudo bash ./remote_install_yuma.sh root 172.16.0.41 nios2`
 
 
 ### 2) Install the cli-mxp module.
 
-`$ sudo bash /examples_modules/utils_scripts/pruba.sh.sh root 172.16.0.41 cli-mxp nios2`
+`$ cd ./examples_modules/utils_scripts && bash ./pruba.sh root 172.16.0.41 cli-mxp nios2`
 
 ### 3) In the device, run:
 `$ monitor`  
