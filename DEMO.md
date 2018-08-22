@@ -6,8 +6,7 @@
 
 ### 2) Install the cli-mxp module and startup config.
 
-`$ cd ./examples_modules/utils_scripts && bash ./pruba.sh root 172.16.0.41 cli-mxp nios2`  
-`$ scp -r ./startup-cfg.xml root@172.16.0.41:/root/.yuma/`
+`$ cd ./examples_modules/utils_scripts && bash ./pruba.sh root 172.16.0.41 cli-mxp nios2` 
 
 ### 3) In the device, run:
 `$ monitor`  
