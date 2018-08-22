@@ -15,3 +15,8 @@
 
 ### 4) Execute the yuma client:
 `$ yangcli --user=root --pass=123 --timeout=120 --server=172.16.0.41`
+
+### 5) Test ping
+`$ ssh usuario@ruka`  
+`$ sudo service networking restart`  
+`$ ping6 -I enp1s0f0 2607:f0d0:2001:a::3`  
