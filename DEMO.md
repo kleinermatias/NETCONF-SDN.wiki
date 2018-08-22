@@ -13,4 +13,4 @@
 `$ cd ~/usrapp/sbin/ && ./netconfd --module=cli-mxp --log-level="debug4" --superuser=root --with-startup=true`
 
 ### 4) Execute the yuma client:
-`$ yangcli --user=root --server=172.16.0.41 --pass=123 --timeout=120`
+`$ yangcli --user=root --pass=123 --timeout=120 --server=172.16.0.41`
