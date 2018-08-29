@@ -25,7 +25,7 @@ Import project > select .pom file.
 `$ cd $ONOS_ROOT && onos-buck-publish-local` 
  
 9- **Build Project (BUCK)**  
-`$ tools/build/onos-buck build onos --show-output`
+`$ cd $ONOS_ROOT && tools/build/onos-buck build onos --show-output`
 
 10- **Install app**   
 `$ cd $ONOS_ROOT/buck-out/gen/drivers/fujitsu/onos-drivers-fujitsu-oar`    
