@@ -39,3 +39,9 @@ $ cd $ONOS_ROOT && tools/build/onos-buck test
 > **NOTA2:** Para compilar y correr el onos localmente (sin docker):  
 $ cd $ONOS_ROOT && tools/build/onos-buck run onos-local -- clean debug
 
+
+> **NOTA3:** To attach to the ONOS CLI console, run:  
+$ cd $ONOS_ROOT && tools/test/bin/onos karaf@localhost
+
+
+
