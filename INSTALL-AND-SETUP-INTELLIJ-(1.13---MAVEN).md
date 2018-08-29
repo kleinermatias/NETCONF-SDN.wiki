@@ -20,3 +20,9 @@
 
 7- **Import Project**  
 Import project > select .pom file. 
+
+8- **Publish the artifacts**  
+`$ cd $ONOS_ROOT && onos-buck-publish-local` 
+ 
+9- **Build Project**  
+`$ cd $ONOS_ROOT/tools/package/archetypes && mci` 
