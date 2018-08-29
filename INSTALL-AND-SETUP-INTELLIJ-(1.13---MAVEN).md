@@ -24,5 +24,18 @@ Import project > select .pom file.
 8- **Publish the artifacts**  
 `$ cd $ONOS_ROOT && onos-buck-publish-local` 
  
-9- **Build Project**  
-`$ cd $ONOS_ROOT/tools/package/archetypes && mci` 
+9- **Build Project (BUCK)**  
+`$ tools/build/onos-buck build onos --show-output`
+
+10- **Install app**   
+`$ cd $ONOS_ROOT/buck-out/gen/drivers/fujitsu/onos-drivers-fujitsu-oar`    
+`$ onos-app onos-ip reinstall! ./app.oar` 
+
+
+> **NOTA1:** Para correr los test:  
+$ cd $ONOS_ROOT && tools/build/onos-buck test
+
+
+> **NOTA2:** Para compilar y correr el onos localmente (sin docker):  
+$ cd $ONOS_ROOT && tools/build/onos-buck run onos-local -- clean debug
+
