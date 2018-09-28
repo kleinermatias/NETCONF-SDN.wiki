@@ -45,3 +45,8 @@ $ cd $ONOS_ROOT && tools/test/bin/onos karaf@localhost
 
 
 
+
+
+curl -X POST -H "content-type:application/json" http://127.0.0.1:8181/onos/v1/network/configuration -d @/home/mkleiner/Escritorio/NETCONF-SDN/onos/dispositivo.json --user onos:rocks
+
+
